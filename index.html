@@ -233,7 +233,7 @@
               <div class="pcard__body">
                 <div class="pcard__meta"><span class="pill">AI · iOS</span><span>2026</span></div>
                 <h3><button class="pcard__open" type="button">SpotOn</button></h3>
-                <p>An iOS app for learning English, with LLM tutors, speech and Vision.</p>
+                <p>An iOS app for learning English, with LLM tutors, speech and on-device text scanning.</p>
                 <div class="pcard__foot">
                   <span class="pcard__hint"><svg aria-hidden="true"><use href="#i-plus"/></svg>Details</span>
                   <a class="link" href="https://github.com/ofekfanian/SpotOn" target="_blank" rel="noopener">Code <svg aria-hidden="true"><use href="#i-out"/></svg></a>
@@ -252,11 +252,13 @@
                   <h2 class="dlg__title">SpotOn</h2>
                   <p>An AI-powered iOS app for learning English, with LLM-based AI tutors, speech-to-text validation and gamified word banks.</p>
                   <ul class="bullets">
-                    <li>LLM enrichment services generate dynamic educational content</li>
-                    <li>Speech Recognition and Vision services for an interactive learning experience</li>
+                    <li>LLM enrichment services (Gemini) generate dynamic educational content</li>
+                    <li>Scan Text: Apple Vision reads English from a photo of a page or menu, on the device and offline, and you pick which words go into your Word Bank</li>
+                    <li>Speech Recognition for spoken practice and voice calls with the AI tutor</li>
+                    <li>API keys kept out of URLs (sent in request headers), and the Firebase key restricted to the app's own bundle IDs</li>
                     <li>Backend built on Firestore and Realtime Database</li>
                   </ul>
-                  <ul class="stack" aria-label="Tech stack"><li>Swift</li><li>SwiftUI</li><li>LLM</li><li>Speech</li><li>Vision</li><li>Firebase</li></ul>
+                  <ul class="stack" aria-label="Tech stack"><li>Swift</li><li>SwiftUI</li><li>Gemini</li><li>Apple Vision</li><li>Speech</li><li>Firebase</li></ul>
                   <a class="btn btn--dark" href="https://github.com/ofekfanian/SpotOn" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>View code on GitHub</a>
                 </div>
               </template>
