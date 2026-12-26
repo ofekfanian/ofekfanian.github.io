@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ofek Fanian · AI Software Engineer</title>
-  <meta name="description" content="Ofek Fanian, AI software engineer building complete products end to end: LLM, speech and Vision features, ML classification, SQL databases and mobile apps.">
+  <title>Ofek Fanian · Software Engineer</title>
+  <meta name="description" content="Ofek Fanian, software engineer who builds products end to end, from the database and backend to the mobile app.">
   <meta name="author" content="Ofek Fanian">
   <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
 
   <!-- Social previews (LinkedIn, WhatsApp, X). Live address: https://ofekfanian.com/ -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ofek Fanian · AI Software Engineer | Backend · Data & ML · Mobile">
-  <meta property="og:description" content="AI, backend, data and mobile projects, from an iOS app with LLM tutors and a 98%-accurate spam classifier to a normalized PostgreSQL system.">
+  <meta property="og:title" content="Ofek Fanian · Software Engineer | Backend · Data & ML · Mobile">
+  <meta property="og:description" content="Projects with screenshots and code: an iOS app with LLM tutors, a tool-calling agent, real-time phishing detection and more.">
   <meta property="og:url" content="https://ofekfanian.com/">
-  <meta property="og:image" content="https://ofekfanian.com/og-image.png?v=3">
+  <meta property="og:image" content="https://ofekfanian.com/og-image.png?v=5">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=12">
   <script>
     document.documentElement.classList.add('js');
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
@@ -82,7 +82,7 @@
           </div>
           <h1 class="hero__title reveal">
             <span class="rise"><span>Ofek</span> <span>Fanian</span></span>
-            <span class="hero__role">AI Software Engineer, <em>Backend, Data &amp; Mobile</em></span>
+            <span class="hero__role">Software Engineer, <em>Backend, Data &amp; ML, Mobile</em></span>
           </h1>
           <p class="hero__lead reveal">I build complete products end to end, from the database to the app in your hand, with AI where it does real work.</p>
           <div class="hero__cta reveal">
@@ -166,15 +166,29 @@
       <div class="wrap about">
         <figure class="portrait reveal">
           <img src="assets/img/ofek-portrait.webp" width="760" height="930" alt="Portrait of Ofek Fanian" loading="lazy">
-          <figcaption><strong>Ofek Fanian</strong><span>AI Software Engineer</span></figcaption>
+          <figcaption><strong>Ofek Fanian</strong><span>Software Engineer</span></figcaption>
         </figure>
         <div class="about__main">
         <div class="about__copy reveal">
           <p class="eyebrow"><span>01</span> About</p>
           <h2 id="about-title">I own what I build, from the first screen to deployment</h2>
-          <p>I'm completing a B.Sc. in Computer Science at Afeka College. I've integrated LLMs, speech recognition and Apple Vision into mobile apps, trained ML models for NLP classification, and designed normalized SQL databases.</p>
-          <p>I also build asynchronous backend services with FastAPI, REST and WebSockets, write Python automation scripts and CI/CD pipelines, and work every day with AI agents like Claude Code.</p>
-          <p>I'm open to roles in AI, backend, data or mobile. I work in Hebrew and English.</p>
+          <p>I'm a software engineer who builds products end to end, from the database and backend to the mobile app. I learn fast, work independently, and have strong debugging and testing habits.</p>
+          <p>I'm a B.Sc. Computer Science student at Afeka College, and I work in Hebrew and English.</p>
+        </div>
+        <div class="about__side reveal">
+          <h3 class="about__label">Experience</h3>
+          <ol class="timeline">
+            <li>
+              <span class="timeline__date">2026 – Present</span>
+              <strong>Web Developer, Ofek Fanian · Website Building</strong>
+              <span><a href="https://dan-empire.com/" target="_blank" rel="noopener">dan-empire.com</a>: urban-renewal company website. HTML, CSS, JavaScript, Firebase Firestore, Web3Forms.<br><a href="https://trio-technology.com/" target="_blank" rel="noopener">trio-technology.com</a>: Hebrew / English site for a fitness-equipment importer, with dark mode. HTML, CSS, JavaScript.</span>
+            </li>
+            <li>
+              <span class="timeline__date">2022 – Present</span>
+              <strong>Private Tutor</strong>
+              <span>Programming, mathematics and data structures, explained step by step and adapted to each student.</span>
+            </li>
+          </ol>
         </div>
         <div class="about__side reveal">
           <h3 class="about__label">Education</h3>
@@ -225,6 +239,39 @@
         <div class="carousel reveal">
           <ul class="carousel__track" id="project-track" tabindex="0" aria-label="Projects, scroll sideways for more">
 
+            <!-- PhishGuard -->
+            <li class="pcard" data-tags="backend data">
+              <div class="pcard__visual v-shot" aria-hidden="true">
+                <img src="assets/img/phishguard-dashboard.webp" width="800" height="507" alt="" loading="lazy">
+              </div>
+              <div class="pcard__body">
+                <div class="pcard__meta"><span class="pill">Backend · Security</span><span>2026</span></div>
+                <h3><button class="pcard__open" type="button">PhishGuard</button></h3>
+                <p>Real-time detection of domains that impersonate well-known brands.</p>
+                <div class="pcard__foot">
+                  <span class="pcard__hint"><svg aria-hidden="true"><use href="#i-plus"/></svg>Details</span>
+                  <a class="link" href="https://github.com/ofekfanian/phishguard" target="_blank" rel="noopener">Code <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+                </div>
+              </div>
+              <template class="pcard__details">
+                <div class="dlg__visual v-shot">
+                  <img src="assets/img/phishguard-dashboard.webp" width="800" height="507" alt="PhishGuard dashboard running on live data">
+                </div>
+                <div class="dlg__body">
+                  <div class="pcard__meta"><span class="pill">Backend · Security</span><span>2026</span></div>
+                  <h2 class="dlg__title">PhishGuard</h2>
+                  <p>Real-time detection of domains that impersonate well-known brands, built on public Certificate Transparency logs.</p>
+                  <ul class="bullets">
+                    <li>Follows 14 public CT logs directly and gives each newly certified domain a 0-100 score with a written reason for every point</li>
+                    <li>Catches digit swaps, homoglyphs and typosquatting, and adjusts the score by domain age looked up over RDAP</li>
+                    <li>FastAPI REST API and a live dashboard, with 51 automated tests run on GitHub Actions</li>
+                  </ul>
+                  <ul class="stack" aria-label="Tech stack"><li>Python</li><li>FastAPI</li><li>asyncio</li><li>SQLAlchemy</li><li>pytest</li></ul>
+                  <a class="btn btn--dark" href="https://github.com/ofekfanian/phishguard" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>View code on GitHub</a>
+                </div>
+              </template>
+            </li>
+
             <!-- SpotOn -->
             <li class="pcard" data-tags="ai mobile backend">
               <div class="pcard__visual v-spoton" aria-hidden="true">
@@ -266,84 +313,45 @@
               </template>
             </li>
 
-            <!-- PhishGuard -->
-            <li class="pcard" data-tags="backend data">
-              <div class="pcard__visual v-shot" aria-hidden="true">
-                <img src="assets/img/phishguard-dashboard.webp" width="800" height="507" alt="" loading="lazy">
-              </div>
-              <div class="pcard__body">
-                <div class="pcard__meta"><span class="pill">Backend · Security</span><span>2026</span></div>
-                <h3><button class="pcard__open" type="button">PhishGuard</button></h3>
-                <p>Real-time detection of domains that impersonate well-known brands.</p>
-                <div class="pcard__foot">
-                  <span class="pcard__hint"><svg aria-hidden="true"><use href="#i-plus"/></svg>Details</span>
-                  <a class="link" href="https://github.com/ofekfanian/phishguard" target="_blank" rel="noopener">Code <svg aria-hidden="true"><use href="#i-out"/></svg></a>
-                </div>
-              </div>
-              <template class="pcard__details">
-                <div class="dlg__visual v-shot">
-                  <img src="assets/img/phishguard-dashboard.webp" width="800" height="507" alt="PhishGuard dashboard running on live data">
-                </div>
-                <div class="dlg__body">
-                  <div class="pcard__meta"><span class="pill">Backend · Security</span><span>2026</span></div>
-                  <h2 class="dlg__title">PhishGuard</h2>
-                  <p>Real-time detection of domains that impersonate well-known brands, built on public Certificate Transparency logs.</p>
-                  <ul class="bullets">
-                    <li>Follows 14 public CT logs directly and gives each newly certified domain a 0-100 score with a written reason for every point</li>
-                    <li>Catches digit swaps, homoglyphs and typosquatting, and adjusts the score by domain age looked up over RDAP</li>
-                    <li>FastAPI REST API and a live dashboard, with 51 automated tests run on GitHub Actions</li>
-                  </ul>
-                  <ul class="stack" aria-label="Tech stack"><li>Python</li><li>FastAPI</li><li>asyncio</li><li>SQLAlchemy</li><li>pytest</li></ul>
-                  <a class="btn btn--dark" href="https://github.com/ofekfanian/phishguard" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>View code on GitHub</a>
-                </div>
-              </template>
-            </li>
-
-            <!-- College Staff DB -->
-            <li class="pcard" data-tags="backend data">
+            <!-- Course Assistant -->
+            <li class="pcard" data-tags="ai backend">
               <div class="pcard__visual v-db" aria-hidden="true">
                 <div class="db">
-                  <div class="db__bar"><span></span><span></span><span></span><em>PostgreSQL</em></div>
-                  <dl class="db__stats">
-                    <div><dt>Tables</dt><dd>6</dd></div>
-                    <div><dt>Normal form</dt><dd>3NF</dd></div>
-                    <div><dt>SQL reports</dt><dd>12</dd></div>
-                    <div><dt>Triggers</dt><dd>2</dd></div>
-                  </dl>
+                  <div class="db__bar"><span></span><span></span><span></span><em>course-assistant · 7 tools</em></div>
+                  <ul class="tools">
+                    <li>get_today</li><li>get_courses</li><li>get_assignments</li><li>get_upcoming_deadlines</li><li>add_course</li><li>add_assignment</li><li>add_note</li>
+                  </ul>
                 </div>
               </div>
               <div class="pcard__body">
-                <div class="pcard__meta"><span class="pill">Backend · SQL</span><span>2026</span></div>
-                <h3><button class="pcard__open" type="button">College Staff DB</button></h3>
-                <p>A Java CLI on a normalized PostgreSQL database for college staff and research.</p>
+                <div class="pcard__meta"><span class="pill">AI · LLM Agent</span><span>2026</span></div>
+                <h3><button class="pcard__open" type="button">Course Assistant</button></h3>
+                <p>An LLM agent that manages courses, assignments and notes by calling tools.</p>
                 <div class="pcard__foot">
                   <span class="pcard__hint"><svg aria-hidden="true"><use href="#i-plus"/></svg>Details</span>
-                  <a class="link" href="https://github.com/ofekfanian/college-staff-db" target="_blank" rel="noopener">Code <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+                  <a class="link" href="https://github.com/ofekfanian/course-assistant" target="_blank" rel="noopener">Code <svg aria-hidden="true"><use href="#i-out"/></svg></a>
                 </div>
               </div>
               <template class="pcard__details">
                 <div class="dlg__visual v-db">
                   <div class="db">
-                    <div class="db__bar"><span></span><span></span><span></span><em>PostgreSQL</em></div>
-                    <dl class="db__stats">
-                      <div><dt>Tables</dt><dd>6</dd></div>
-                      <div><dt>Normal form</dt><dd>3NF</dd></div>
-                      <div><dt>SQL reports</dt><dd>12</dd></div>
-                      <div><dt>Triggers</dt><dd>2</dd></div>
-                    </dl>
+                    <div class="db__bar"><span></span><span></span><span></span><em>course-assistant · 7 tools</em></div>
+                    <ul class="tools">
+                      <li>get_today</li><li>get_courses</li><li>get_assignments</li><li>get_upcoming_deadlines</li><li>add_course</li><li>add_assignment</li><li>add_note</li>
+                    </ul>
                   </div>
                 </div>
                 <div class="dlg__body">
-                  <div class="pcard__meta"><span class="pill">Backend · SQL</span><span>2026</span></div>
-                  <h2 class="dlg__title">College Staff DB</h2>
-                  <p>A Java CLI application backed by a normalized PostgreSQL database to manage college staff, departments, committees and research articles.</p>
+                  <div class="pcard__meta"><span class="pill">AI · LLM Agent</span><span>2026</span></div>
+                  <h2 class="dlg__title">Course Assistant</h2>
+                  <p>An LLM agent that manages courses, assignments and notes from plain-language requests, built in a pair as a course project.</p>
                   <ul class="bullets">
-                    <li>6-table schema normalized to 3NF, with single-table inheritance for lecturer degree subtypes and a many-to-many junction for committee membership</li>
-                    <li>12 SQL queries for statistics and reports</li>
-                    <li>2 BEFORE INSERT/UPDATE triggers enforcing degree-based business rules</li>
+                    <li>7 tools for reading and updating courses, assignments, deadlines and notes</li>
+                    <li>A tool-calling loop written by hand on the Claude API, then a full LangChain agent</li>
+                    <li>Tools validate their input and return clear errors, so the model can react to them</li>
                   </ul>
-                  <ul class="stack" aria-label="Tech stack"><li>Java</li><li>PostgreSQL</li><li>JDBC</li><li>CLI</li></ul>
-                  <a class="btn btn--dark" href="https://github.com/ofekfanian/college-staff-db" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>View code on GitHub</a>
+                  <ul class="stack" aria-label="Tech stack"><li>Python</li><li>Claude API</li><li>LangChain</li><li>Tool Calling</li></ul>
+                  <a class="btn btn--dark" href="https://github.com/ofekfanian/course-assistant" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>View code on GitHub</a>
                 </div>
               </template>
             </li>
@@ -470,6 +478,55 @@
               </template>
             </li>
 
+            <!-- College Staff DB -->
+            <li class="pcard" data-tags="backend data">
+              <div class="pcard__visual v-db" aria-hidden="true">
+                <div class="db">
+                  <div class="db__bar"><span></span><span></span><span></span><em>PostgreSQL</em></div>
+                  <dl class="db__stats">
+                    <div><dt>Tables</dt><dd>6</dd></div>
+                    <div><dt>Normal form</dt><dd>3NF</dd></div>
+                    <div><dt>SQL reports</dt><dd>12</dd></div>
+                    <div><dt>Triggers</dt><dd>2</dd></div>
+                  </dl>
+                </div>
+              </div>
+              <div class="pcard__body">
+                <div class="pcard__meta"><span class="pill">Backend · SQL</span><span>2026</span></div>
+                <h3><button class="pcard__open" type="button">College Staff DB</button></h3>
+                <p>A Java CLI on a normalized PostgreSQL database for college staff and research.</p>
+                <div class="pcard__foot">
+                  <span class="pcard__hint"><svg aria-hidden="true"><use href="#i-plus"/></svg>Details</span>
+                  <a class="link" href="https://github.com/ofekfanian/college-staff-db" target="_blank" rel="noopener">Code <svg aria-hidden="true"><use href="#i-out"/></svg></a>
+                </div>
+              </div>
+              <template class="pcard__details">
+                <div class="dlg__visual v-db">
+                  <div class="db">
+                    <div class="db__bar"><span></span><span></span><span></span><em>PostgreSQL</em></div>
+                    <dl class="db__stats">
+                      <div><dt>Tables</dt><dd>6</dd></div>
+                      <div><dt>Normal form</dt><dd>3NF</dd></div>
+                      <div><dt>SQL reports</dt><dd>12</dd></div>
+                      <div><dt>Triggers</dt><dd>2</dd></div>
+                    </dl>
+                  </div>
+                </div>
+                <div class="dlg__body">
+                  <div class="pcard__meta"><span class="pill">Backend · SQL</span><span>2026</span></div>
+                  <h2 class="dlg__title">College Staff DB</h2>
+                  <p>A Java CLI application backed by a normalized PostgreSQL database to manage college staff, departments, committees and research articles.</p>
+                  <ul class="bullets">
+                    <li>6-table schema normalized to 3NF, with single-table inheritance for lecturer degree subtypes and a many-to-many junction for committee membership</li>
+                    <li>12 SQL queries for statistics and reports</li>
+                    <li>2 BEFORE INSERT/UPDATE triggers enforcing degree-based business rules</li>
+                  </ul>
+                  <ul class="stack" aria-label="Tech stack"><li>Java</li><li>PostgreSQL</li><li>JDBC</li><li>CLI</li></ul>
+                  <a class="btn btn--dark" href="https://github.com/ofekfanian/college-staff-db" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>View code on GitHub</a>
+                </div>
+              </template>
+            </li>
+
             <!-- Bank Heist -->
             <li class="pcard" data-tags="game">
               <div class="pcard__visual v-photo" aria-hidden="true">
@@ -584,87 +641,62 @@
 
         <div class="skills">
           <div class="skill skill--ai reveal">
-            <h3>AI &amp; Machine Learning</h3>
+            <h3>AI &amp; ML</h3>
             <ul class="chips">
-              <li>LLM integration</li><li>Speech Recognition</li><li>Apple Vision</li>
+              <li>LLM APIs (Gemini, Claude)</li>
+              <li>Tool-Calling Agents</li>
+              <li>Prompt Engineering (Structured JSON Output)</li>
               <li><img src="assets/icons/scikitlearn.svg" alt="" width="16" height="16">scikit-learn</li>
-              <li><img src="assets/icons/pandas.svg" alt="" width="16" height="16" class="mono">pandas</li>
               <li>NumPy</li>
-              <li>NLP · Naive Bayes · Bag-of-Words</li>
+              <li>NLP (Naive Bayes)</li>
+              <li>Speech-to-Text</li>
+              <li>Apple Vision (OCR)</li>
             </ul>
           </div>
           <div class="skill reveal">
-            <h3>LLMs &amp; AI Tools</h3>
+            <h3>Backend &amp; Data</h3>
             <ul class="chips">
-              <li>Google Gemini</li><li>Anthropic Claude</li><li>Prompt Engineering</li><li>Structured Data Extraction</li>
-              <li>Claude Code</li><li>GitHub Copilot</li><li>Agentic Workflows</li>
+              <li>FastAPI</li>
+              <li><img src="assets/icons/nodejs.svg" alt="" width="16" height="16">Node.js / Express</li>
+              <li>REST APIs</li>
+              <li>WebSockets</li>
+              <li><img src="assets/icons/postgresql.svg" alt="" width="16" height="16">PostgreSQL</li>
+              <li>MySQL</li>
+              <li><img src="assets/icons/firebase.svg" alt="" width="16" height="16">Firebase</li>
+              <li>JWT / RBAC</li>
             </ul>
           </div>
           <div class="skill reveal">
             <h3>Languages</h3>
             <ul class="chips">
               <li><img src="assets/icons/python.svg" alt="" width="16" height="16">Python</li>
-              <li><img src="assets/icons/javascript.svg" alt="" width="16" height="16">JavaScript</li>
-              <li>TypeScript</li>
-              <li><img src="assets/icons/kotlin.svg" alt="" width="16" height="16">Kotlin</li>
               <li><img src="assets/icons/java.svg" alt="" width="16" height="16">Java</li>
+              <li><img src="assets/icons/kotlin.svg" alt="" width="16" height="16">Kotlin</li>
               <li><img src="assets/icons/swift.svg" alt="" width="16" height="16">Swift</li>
-              <li><img src="assets/icons/c.svg" alt="" width="16" height="16">C</li>
+              <li><img src="assets/icons/javascript.svg" alt="" width="16" height="16">JavaScript / TypeScript</li>
               <li><img src="assets/icons/csharp.svg" alt="" width="16" height="16">C#</li>
+              <li><img src="assets/icons/c.svg" alt="" width="16" height="16">C</li>
               <li>SQL</li>
             </ul>
           </div>
           <div class="skill reveal">
-            <h3>Backend</h3>
+            <h3>Mobile &amp; Web</h3>
             <ul class="chips">
-              <li>FastAPI</li><li>SQLAlchemy</li>
-              <li><img src="assets/icons/nodejs.svg" alt="" width="16" height="16">Node.js</li><li>Express.js</li>
-              <li><img src="assets/icons/postgresql.svg" alt="" width="16" height="16">PostgreSQL</li>
-              <li>MySQL</li><li>JDBC</li><li>REST APIs</li><li>WebSockets</li><li>Event-Driven</li><li>Auth (RBAC, JWT)</li><li>pytest</li>
+              <li><img src="assets/icons/android.svg" alt="" width="16" height="16">Android (Kotlin)</li>
+              <li><img src="assets/icons/apple.svg" alt="" width="16" height="16" class="mono">iOS (SwiftUI, UIKit)</li>
+              <li>React</li>
+              <li>Next.js</li>
+              <li><img src="assets/icons/unity.svg" alt="" width="16" height="16" class="mono">Unity</li>
             </ul>
           </div>
           <div class="skill reveal">
-            <h3>Web</h3>
-            <ul class="chips">
-              <li>React</li><li>Next.js</li><li>HTML5</li><li>CSS</li><li>Tailwind CSS</li><li>Responsive Design</li>
-            </ul>
-          </div>
-          <div class="skill reveal">
-            <h3>Mobile</h3>
-            <ul class="chips">
-              <li><img src="assets/icons/android.svg" alt="" width="16" height="16">Android SDK</li>
-              <li>Jetpack</li>
-              <li><img src="assets/icons/apple.svg" alt="" width="16" height="16" class="mono">SwiftUI</li>
-              <li>UIKit</li><li>React Native</li>
-              <li>Google Play Services</li><li>CoreLocation</li>
-            </ul>
-          </div>
-          <div class="skill reveal">
-            <h3>Cloud &amp; Automation</h3>
-            <ul class="chips">
-              <li>Cloud Infrastructure</li>
-              <li><img src="assets/icons/firebase.svg" alt="" width="16" height="16">Firebase</li>
-              <li><img src="assets/icons/docker.svg" alt="" width="16" height="16">Docker</li>
-              <li>CI/CD · GitHub Actions</li><li>Jenkins</li><li>Python Automation Scripts</li><li>VPS Deployment</li><li>Monitoring &amp; Logging</li>
-            </ul>
-          </div>
-          <div class="skill reveal">
-            <h3>Tools</h3>
+            <h3>Tools &amp; DevOps</h3>
             <ul class="chips">
               <li><img src="assets/icons/git.svg" alt="" width="16" height="16">Git</li>
+              <li>CI/CD (GitHub Actions, Jenkins)</li>
+              <li><img src="assets/icons/docker.svg" alt="" width="16" height="16">Docker</li>
               <li><img src="assets/icons/linux.svg" alt="" width="16" height="16">Linux</li>
-              <li>IntelliJ IDEA</li>
-              <li>CLion</li>
-              <li><img src="assets/icons/androidstudio.svg" alt="" width="16" height="16">Android Studio</li>
-              <li><img src="assets/icons/xcode.svg" alt="" width="16" height="16">Xcode</li>
-              <li><img src="assets/icons/gradle.svg" alt="" width="16" height="16" class="mono">Gradle</li>
-              <li><img src="assets/icons/unity.svg" alt="" width="16" height="16" class="mono">Unity (URP)</li>
-            </ul>
-          </div>
-          <div class="skill skill--wide reveal">
-            <h3>Foundations</h3>
-            <ul class="chips">
-              <li>OOP</li><li>Design Patterns</li><li>Data Structures &amp; Algorithms</li><li>Relational Database Design</li><li>Computer Architecture</li><li>Operating Systems</li><li>Computer Networks</li>
+              <li>pytest</li>
             </ul>
           </div>
         </div>
@@ -678,7 +710,7 @@
           <div class="cta__glow" aria-hidden="true"></div>
           <p class="eyebrow eyebrow--light"><span>04</span> Contact</p>
           <h2 id="contact-title">Let's build something together.</h2>
-          <p class="cta__text">I'm open to roles in AI, backend, data or mobile. The fastest way to reach me is email or LinkedIn.</p>
+          <p class="cta__text">The fastest way to reach me is email or LinkedIn.</p>
           <div class="cta__actions">
             <a class="btn btn--accent" href="mailto:ofekfanian689@gmail.com">
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
